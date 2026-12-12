@@ -1,14 +1,13 @@
 # Source notes
 
-Checked 2026-12-12. The initial catalog emphasizes product demos, code-rendered video, and audiovisual review.
+Checked 2026-12-12. The README lists three upstream Skills that complement a Launchry product demo.
 
-| Source | Search or check | Result |
-| --- | --- | --- |
-| GitHub code search | `"gpt-6.3-astra" filename:SKILL.md` | Reviewed the first 30 hits for video workflows and opened the upstream files for Astra AV and Code to Video (C++). Astra Voice Eval overlaps with Astra AV and is covered by the broader entry. |
-| GitHub repository search | `gpt-6-3-astra in:name` | Reviewed the first page of 50 results, out of 56 reported. It surfaced galleries, prompts, and evaluation materials, including Yihui's video gallery and Sound & Motion. |
-| Public web search and upstream repositories | `"GPT-6.3 Astra" "SKILL.md"` and Codex video skill queries | Found ViewGum's Skill and author-published Codex run, and checked the upstream HyperFrames and Remotion files. |
-| OpenAI API documentation | [Using GPT-6.3](https://developers.openai.com/api/docs/guides/latest-model) | Verified OpenAI's recommendation to use the OpenAI Docs Skill for migration. |
+| Skill | What was checked |
+| --- | --- |
+| Vertical Video Script | The [Skill instructions](https://github.com/viewgum/gpt-6.3-video-script-skill/blob/main/skills/vertical-video-script/SKILL.md) and a [publisher-reported Codex run using GPT-6.3 Astra](https://github.com/viewgum/gpt-6.3-video-script-skill/blob/main/examples/first-dental-cleaning.md). |
+| HyperFrames | The [Skill instructions](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/SKILL.md) and the maintainer's [Codex setup guide](https://github.com/heygen-com/hyperframes/blob/main/docs/guides/with-codex.mdx). |
+| Remotion Captions | The [Skill instructions](https://github.com/remotion-dev/skills/blob/main/skills/remotion-captions/SKILL.md) and upstream [installation notes](https://github.com/remotion-dev/skills). |
 
-The first column of each Skill table links to its upstream instructions. The publisher's example or model selection documents the Astra connection where available. The initial review checked public sources and links. Live execution of the third-party Skills is still unverified.
+Discovery used GitHub code search for `"gpt-6.3-astra" filename:SKILL.md`, repository search for `gpt-6-3-astra in:name`, and public search for Codex video Skills. The catalog links to the upstream instructions. Live runs with the three external Skills have yet to be independently verified.
 
-For a new catalog entry, check that the source contains a usable Skill and link model-specific evidence when available. Galleries, prompts, and evaluation corpora belong under examples.
+To suggest another Skill, describe how it helps someone script, animate, caption, or review a product video. Link to the author and include a public Astra example when available.

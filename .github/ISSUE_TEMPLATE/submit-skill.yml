@@ -1,5 +1,5 @@
 name: Suggest a Skill
-description: Share an Agent Skill for video work in Codex
+description: Share an Agent Skill that helps make product videos in Codex
 title: "Skill suggestion: "
 body:
   - type: input
@@ -12,7 +12,7 @@ body:
   - type: textarea
     id: use
     attributes:
-      label: What does it help someone do?
+      label: How does it help someone make a product video?
     validations:
       required: true
   - type: input
